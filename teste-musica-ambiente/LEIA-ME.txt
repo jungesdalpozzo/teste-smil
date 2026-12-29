@@ -1,0 +1,21 @@
+TESTE DE MUSICA AMBIENTE - GARLIC PLAYER
+Conteudo: index.smil + pasta media/ (3 musicas de 20 s = tons de 220/440/660 Hz,
+3 telas coloridas, 1 video de 8 s COM som de 1000 Hz).
+
+COMO RODAR
+1. Hospede esta pasta inteira num servidor HTTP (ex.: pasta no EasyPanel/nginx).
+   Precisa devolver Last-Modified e Content-Length corretos.
+2. Na TV de teste, aponte o Garlic para a URL do index.smil.
+3. Deixe ligado e anote cada resultado abaixo.
+
+O QUE OBSERVAR
+A. Ao iniciar: o som (tons 220->440->660 Hz em loop) toca junto com as telas vermelha/verde/azul?
+B. Na tela do video: o bipe de 1000 Hz soa POR CIMA da musica ou a musica para?
+C. A musica emenda de uma faixa para outra sem silencio longo? Repete depois da 3a?
+D. Troque a cor de uma tela (ou renomeie uma musica) no servidor e espere ate 60 s:
+   a musica corta/reinicia quando o indice muda?
+E. Desligue a rede da TV por 10 min: imagens e musica continuam?
+F. Deixe 4 a 8 horas ligado: trava, esquenta, perde audio?
+G. Se o Garlic enviar play log: aparecem os contentId musica-1..3?
+
+Se A falhar, anote a versao do Garlic e o modelo/Android do box.

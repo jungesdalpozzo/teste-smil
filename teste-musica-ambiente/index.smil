@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smil xmlns="http://www.w3.org/ns/SMIL">
+  <head>
+    <meta name="title" content="Teste musica ambiente Indoor 360"/>
+    <meta http-equiv="Refresh" content="60"/>
+    <layout>
+      <root-layout width="1280" height="720" backgroundColor="#000000"/>
+      <region regionName="tela" top="0" left="0" width="100%" height="100%" z-index="1"/>
+    </layout>
+  </head>
+  <body>
+    <par>
+      <!-- TRILHA 1: musica ambiente, sem regiao, repete sempre -->
+      <seq repeatCount="indefinite">
+        <audio src="media/musica1.mp3"><param name="logContentId" value="musica-1"/></audio>
+        <audio src="media/musica2.mp3"><param name="logContentId" value="musica-2"/></audio>
+        <audio src="media/musica3.mp3"><param name="logContentId" value="musica-3"/></audio>
+      </seq>
+      <!-- TRILHA 2: imagens e um video COM som (teste de sobreposicao) -->
+      <seq repeatCount="indefinite">
+        <img src="media/tela1.png" region="tela" dur="10s"><param name="logContentId" value="tela-vermelha"/></img>
+        <img src="media/tela2.png" region="tela" dur="10s"><param name="logContentId" value="tela-verde"/></img>
+        <video src="media/video_com_som.mp4" region="tela"><param name="logContentId" value="video-com-som"/></video>
+        <img src="media/tela3.png" region="tela" dur="10s"><param name="logContentId" value="tela-azul"/></img>
+      </seq>
+    </par>
+  </body>
+</smil>
